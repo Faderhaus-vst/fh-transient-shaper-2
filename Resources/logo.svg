@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <!-- PB-Logo-Muster: dunkle Kachel, Symbol als Strich in der Farbe des Plugins (Strich 12, runde Enden) -->
+  <rect x="4" y="4" width="248" height="248" rx="56" fill="#111111"/>
+  <rect x="4.5" y="4.5" width="247" height="247" rx="55.5" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+  <g fill="none" stroke="#d4e157" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Transient Shaper 2: Anschlag und Ausklang, darunter drei Bandtrenner -->
+    <path d="M48 150 H84 L100 60 Q116 124 208 144"/>
+    <path d="M52 196 H80 M114 196 H142 M176 196 H204"/>
+  </g>
+</svg>
